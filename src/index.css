@@ -1,13 +1,29 @@
 :root {
-  --ivory: #f7f3ee;
-  --beige: #e8ded3;
-  --charcoal: #171717;
-  --brown: #2a211d;
-  --rose: #c99a9a;
-  --pink: #e9cfcf;
-  --burgundy: #7a3038;
-  --serif: 'Cormorant Garamond', serif;
-  --sans: 'Inter', sans-serif;
+  /* ===== "Midnight & Indigo" palette =====
+     Variable names kept from the first theme so every rule still works. */
+  --ivory: #f7f8fa;    /* background */
+  --beige: #edeff4;    /* alternate sections, cards */
+  --charcoal: #0b1020; /* navy ink: text, dark sections */
+  --brown: #111827;    /* deep navy */
+  --rose: #a5b4fc;     /* light indigo: accents on dark backgrounds */
+  --pink: #e0e7ff;     /* indigo tint */
+  --burgundy: #4338ca; /* indigo: main accent on light backgrounds */
+  --terminal: #0f1629;
+  --lemon: #ffe94d;    /* lemon yellow: highlights. Text only on dark backgrounds */
+  --lemon-rgb: 255, 233, 77;
+
+  /* same colours as r,g,b for rgba() */
+  --paper-rgb: 247, 248, 250;
+  --ink-rgb: 11, 16, 32;
+  --deep-rgb: 17, 24, 39;
+  --soft-rgb: 165, 180, 252;
+  --accent-rgb: 67, 56, 202;
+
+  /* ===== Typography: one family, two styles ===== */
+  --display: 'Geist', system-ui, sans-serif;
+  --serif: 'Geist', system-ui, sans-serif; /* headings now use Geist too */
+  --sans: 'Geist', system-ui, sans-serif;
+  --mono: 'Geist Mono', ui-monospace, Menlo, Consolas, monospace;
 }
 
 * {
