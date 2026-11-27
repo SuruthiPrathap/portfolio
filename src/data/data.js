@@ -9,7 +9,7 @@ export const profile = {
   email: 'suruthiprathap814@gmail.com',
   github: 'https://github.com/SuruthiPrathap',
   linkedin: 'https://www.linkedin.com/in/suruthi-prathap-3885742a2',
-  resume: 'projects/resume.pdf',
+  resume: 'projects/Suruthi_Prathaps_Resume.pdf',
 }
 
 // Skills grouped. Remove anything you cannot explain in an interview.
