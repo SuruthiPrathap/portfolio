@@ -2,7 +2,7 @@
 
 My personal portfolio website, built with React and Vite. It shows my projects, internships, skills and contact details.
 
-**Live site:** [ADD YOUR PORTFOLIO LINK HERE]
+**Live site:** https://suruthi-prathap.vercel.app/
 
 ## Projects
 
